@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Methods",
+            "request": "launch",
+            "mainClass": "src.Methods",
+            "projectName": "stage0-templates-Stage0-Template"
+        },
+        {
+            "type": "java",
+            "name": "Methods",
+            "request": "launch",
+            "mainClass": "Methods",
+            "projectName": "Stage0-Template"
+        },
+        {
+            "type": "java",
             "name": "Arrays",
             "request": "launch",
             "mainClass": "Arrays",
