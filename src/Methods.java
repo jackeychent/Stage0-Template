@@ -105,7 +105,7 @@ ScoreKeeper blueAlliance = new ScoreKeeper(30);
     // should now print `true` instead (recall `applyPenalty` isn't involved
     // here, so a starting score is allowed to be negative if passed in
     // directly through the constructor).
-System.out.println(redAlliance.hasWon(blueAlliance.getScore()));
+System.out.println(redAlliance.haswon(blueAlliance.getScore()));
 
     // Call `redAlliance.reset()`, then print `redAlliance.getScore()` again.
     // It should now print `0`, even though `redAlliance` never had any
