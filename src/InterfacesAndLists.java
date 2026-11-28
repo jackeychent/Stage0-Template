@@ -59,15 +59,19 @@ System.out.println(laserCan.distanceMillimeters());
     // Create a Pair of String and Integer (Pair<String, Integer>) with the values "Robot" and 254.
     // Print the first value and the second value separated by a space using getFirst() and getSecond().
 Pair<String, Integer> robotPair= new Pair<>("Robot",254);
-
+System.out.println(robotPair.getFirst() + "" + robotPair.getSecond());
     // Create a List of Strings (`List<String>`) named `subsystems` using `new ArrayList<>()`.
+    List<String> subsystems = new ArrayList<>();
     // Add the strings "Drivetrain", "Intake", and "Shooter" to `subsystems`.
-
-
+subsystems.add("Drivetrain");
+subsystems.add("Intake");
+subsystems.add("Shooter");
     // Print the size of the `subsystems` list.
-
+System.out.println(subsystems.size());
 
     // Using a for-each loop, iterate over `subsystems` and print each subsystem name.
-
+for (String subsystem : subsystems) {
+    System.out.println(subsystem);
+}
 
 }
